@@ -1,0 +1,115 @@
+/* Retained redesign changes only: palette, hero and photo upload boxes. */
+@font-face {
+  font-family: "Good Frame Sans";
+  src: url("../Assets/ABCFavoritTrial-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --seedling:#F5F1E8; --sow:#191919; --foliage:#191919;
+  --pebble:#E9AE83; --rainfall:#E9AE83; --sprout:#E9AE83;
+  --mist:#D3CEC3; --upload-tile:#EBE7DD;
+  --header-background:var(--seedling); --header-foreground:var(--sow);
+  --announcement-background:var(--sow);
+}
+/* Colour application, without changing the original layout or typography. */
+.cart-count { background:var(--sow); color:var(--seedling); }
+.palette-spread { background:#EBE7DD60; }
+.palette-panel,.palette-panel.has-pictures { background:transparent; }
+.purchase-button:not(:disabled):hover { background:var(--action); }
+.product-option:has(input:checked) { background:var(--rainfall); }
+.add-photo-set-button { background:var(--cream); }
+.site-footer { background:var(--sow); color:var(--cream); }
+.site-footer a,.site-footer p,.site-footer .footer-meta { color:var(--cream); }
+.footer-rule { background:#f5f1e830; }
+
+/* Keep the complete hero treatment; scope its font and gutter to the hero. */
+.homepage {
+  --font-body:"Good Frame Sans", Arial, sans-serif;
+  --page-gutter:clamp(20px,5vw,80px);
+  height:clamp(580px,78svh,850px); min-height:0;
+  font-size:16px; line-height:1.6; letter-spacing:0;
+}
+.homepage::after { top:25%; background:linear-gradient(180deg,transparent 25%,rgba(25,25,25,.16) 60%,rgba(25,25,25,.50)); }
+.hero-intro { top:auto; bottom:44px; left:var(--page-gutter); right:var(--page-gutter); transform:none; text-align:left; display:flex; flex-direction:column; align-items:flex-start; }
+.hero-headline { text-shadow:0 1px 12px #19191955; margin:0; color:var(--cream); font-family:var(--font-hero) !important; font-size:56px; line-height:1.05; font-style:normal; font-weight:300 !important; }
+.hero-headline span { display:block; margin-bottom:0; font-family:var(--font-hero) !important; font-size:28px; line-height:1.05; font-style:normal; font-synthesis:none; }
+.hero-support { max-width:38ch; margin:12px 0 0; font-size:16px; font-weight:400; line-height:1.5; color:var(--cream); }
+.hero-upload-button {
+  margin-top:16px; min-width:0; width:fit-content; max-width:100%;
+  height:48px; min-height:48px; padding:0 24px; border:1px solid var(--sow); border-radius:4px;
+  box-shadow:none; font-size:15px; font-weight:400; letter-spacing:0; line-height:1.3; text-transform:none;
+  transition:background-color 160ms ease,transform 160ms ease,box-shadow 160ms ease;
+}
+.hero-upload-button:hover { background:var(--upload-tile); color:var(--sow); transform:none; }
+.hero-upload-button:active { background:var(--rainfall); transform:none; box-shadow:none; }
+@media (max-width:600px) {
+  .homepage { height:clamp(475.6px,67.24svh,590.4px); }
+  .hero-intro { bottom:32px; }
+  .hero-headline { font-size:min(42px,13.125vw); }
+  .hero-headline span { font-size:22px; }
+  .hero-support { max-width:30ch; font-size:14px; }
+  .hero-upload-button { height:44px; min-height:44px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .homepage *, .homepage *::before, .homepage *::after { transition:none !important; }
+}
+
+/* Keep tile surfaces and plus icons; retain the original uploader geometry. */
+.image-slot { border:1px solid #D3CEC3; border-radius:5px; background:#EBE7DD; aspect-ratio:54 / 86; }
+.image-slot:has(.slot-picker:hover) { background:#e3dfd4; border-color:var(--pebble); }
+.slot-picker:hover { background:transparent; }
+.slot-picker-plus { font-size:22px; color:var(--pebble); }
+
+/* Apricot is the sole accent; action labels and outlines stay black. */
+.purchase-button,
+.purchase-button:not(:disabled),
+.purchase-button:not(:disabled):hover,
+.purchase-button:disabled,
+.purchase-button:disabled #purchase-label,
+.cart-action--primary,
+.cropper-actions #saveCrop,
+.slot-replace-button { color:var(--sow); }
+.cart-action,
+.cart-action--primary,
+.cart-action:not(.cart-action--primary) { border-color:var(--sow) !important; }
+.cart-action:not(.cart-action--primary) { color:var(--sow); }
+.cropper-actions button,
+.cropper-actions button:hover,
+.cropper-actions #saveCrop,
+.slot-replace-button,
+.reset-images-button,
+.add-photo-set-button,
+.showcase-control { border-color:var(--sow); }
+.slot-replace-button:hover { color:var(--cream); }
+.cropper-actions #saveCrop:hover,
+.cart-action--primary:hover { box-shadow:inset 0 0 0 1px var(--sow); }
+a:focus-visible, button:focus-visible,
+.product-option:has(input:focus-visible) { outline-color:var(--sow); }
+
+/* Flat, lightly outlined buttons. Preserve borderless upload pickers. */
+button:not(.slot-picker), .product-option, .hero-upload-button {
+  border-width:1px;
+  border-radius:4px;
+  box-shadow:none !important;
+}
+.hero-upload-button, .hero-upload-button * { letter-spacing:0 !important; }
+.product-option { background:var(--cream); }
+.product-option:has(input:checked) { background:var(--rainfall); }
+.product-option:not(:has(input:checked)):hover { background:var(--upload-tile); }
+.product-option:active, .purchase-button:not(:disabled):active { transform:none; }
+.purchase-button, .purchase-button #purchase-label { text-transform:none; }
+.purchase-button:not(:disabled) { background:var(--sow); color:var(--cream); }
+.purchase-button:not(:disabled):hover { background:#333333; color:var(--cream); }
+.purchase-button:not(:disabled):active { background:var(--sow); }
+.purchase-button:disabled { background:var(--upload-tile); color:#77736C; opacity:1; border-color:#D3CEC3; }
+.purchase-button:disabled #purchase-label { color:inherit; }
+.cart-country-button:focus-visible, .cart-photo-preview-button:focus-visible {
+  outline:2px solid var(--sow); outline-offset:3px;
+}
+@media (max-width:600px) {
+  button:not(.slot-picker), .product-option, .hero-upload-button { min-height:44px; }
+  .showcase-control, .cart-close, .faq-close, .photo-preview-close,
+  .checkout-result-close, .cart-photo-preview-button { min-width:44px; }
+}

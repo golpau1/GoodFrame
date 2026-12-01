@@ -95,7 +95,7 @@
   <link rel="stylesheet" href="Shared/typography.css">
   <style>
     /* Tokyo Studio four-colour palette. */
-    :root { --seedling:#F8F4EB; --sow:#181818; --rainfall:#D7D99B; --foliage:#181818; --sprout:#D7D99B; --mist:#D7D99B; --pebble:#513C60; --page-background:var(--seedling); --primary-tone:var(--foliage); --accent-tone:var(--pebble); --header-tone:var(--sow); --announcement-tone:var(--pebble); --secondary-tone:var(--seedling); --text-tone:var(--sow); --color-background:var(--page-background); --color-primary-text:var(--text-tone); --color-accent:var(--pebble); --upload-background:var(--page-background); --upload-heading:var(--text-tone); --upload-secondary:var(--text-tone); --upload-tile:var(--seedling); --upload-progress:var(--rainfall); --cream:var(--seedling); --secondary-cream:var(--seedling); --brown:var(--sow); --espresso:var(--sow); --buttercream:var(--seedling); --mustard:var(--sprout); --burgundy:var(--pebble); --espresso-brown:var(--sow); --warm-sand:var(--seedling); --muted:rgba(24,24,24,.72); --light:var(--seedling); --divider:var(--mist); --line:var(--mist); --page-gradient:var(--seedling); --header-background:var(--sow); --announcement-background:var(--pebble); --header-foreground:var(--seedling); --announcement-foreground:var(--seedling); --accent:var(--pebble); --action:var(--pebble); --heading-color:var(--sow); --checkout-meta-size:11px; --announcement-height:36px; --header-height:48px; }
+    :root { --seedling:#F8F4EB; --sow:#181818; --rainfall:#E9AE83; --foliage:#181818; --sprout:#E9AE83; --mist:#E9AE83; --pebble:#E9AE83; --page-background:var(--seedling); --primary-tone:var(--foliage); --accent-tone:var(--pebble); --header-tone:var(--sow); --announcement-tone:var(--pebble); --secondary-tone:var(--seedling); --text-tone:var(--sow); --color-background:var(--page-background); --color-primary-text:var(--text-tone); --color-accent:var(--pebble); --upload-background:var(--page-background); --upload-heading:var(--text-tone); --upload-secondary:var(--text-tone); --upload-tile:var(--seedling); --upload-progress:var(--rainfall); --cream:var(--seedling); --secondary-cream:var(--seedling); --brown:var(--sow); --espresso:var(--sow); --buttercream:var(--seedling); --mustard:var(--sprout); --burgundy:var(--pebble); --espresso-brown:var(--sow); --warm-sand:var(--seedling); --muted:rgba(24,24,24,.72); --light:var(--seedling); --divider:var(--mist); --line:var(--mist); --page-gradient:var(--seedling); --header-background:var(--sow); --announcement-background:var(--pebble); --header-foreground:var(--seedling); --announcement-foreground:var(--seedling); --accent:var(--pebble); --action:var(--pebble); --heading-color:var(--sow); --checkout-meta-size:11px; --announcement-height:36px; --header-height:48px; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; scroll-padding-top:var(--header-height); font-family:var(--font-body); }
     body { margin:0; background:var(--page-gradient); color:var(--brown); font-family:var(--font-body); font-weight:400; letter-spacing:.02em; }
@@ -285,7 +285,7 @@
     dialog::backdrop { background:rgba(24,24,24,.35); }
     dialog button { padding:10px 16px; border:1px solid var(--brown); background:transparent; color:inherit; cursor:pointer; }
     .faq-button { position:absolute; top:50%; right:0; display:grid; place-items:center; width:25px; height:25px; margin:0; padding:0; border:1px solid var(--brown); border-radius:50%; background:transparent; color:var(--brown); font-family:var(--font-body); font-size:14px; font-weight:500; line-height:1; transform:translateY(-50%); }
-    .faq-button:hover { background:rgba(215,217,155,.55); }
+    .faq-button:hover { background:rgba(233,174,131,.55); }
     #faq-dialog { width:min(520px,calc(100% - 32px)); max-height:min(700px,calc(100vh - 48px)); padding:0; border:1px solid var(--divider); box-shadow:0 14px 40px rgba(24,24,24,.14); }
     #faq-dialog::backdrop { background:rgba(24,24,24,.18); }
     .faq-shell { padding:28px 30px; }
@@ -348,7 +348,7 @@
     .shipping-country-popover { position:fixed; inset:auto; box-sizing:border-box; margin:0; padding:6px; overflow-x:hidden; overflow-y:auto; overscroll-behavior:contain; border:1px solid var(--divider); border-radius:10px; background:var(--cream); box-shadow:0 12px 30px rgba(24,24,24,.18); color:var(--brown); scrollbar-color:rgba(24,24,24,.72) transparent; scrollbar-width:thin; }
     .shipping-country-popover:not(:popover-open) { display:none; }
     .shipping-country-option { display:flex; width:100%; min-width:0; min-height:40px; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px !important; border:0 !important; border-radius:6px; background:transparent; color:inherit; font:inherit; font-size:10px; font-weight:500; letter-spacing:.045em; line-height:1.35; text-align:left; text-transform:uppercase; cursor:pointer; }
-    .shipping-country-option:hover, .shipping-country-option:focus-visible { outline:none; background:rgba(215,217,155,.4); }
+    .shipping-country-option:hover, .shipping-country-option:focus-visible { outline:none; background:rgba(233,174,131,.4); }
     .shipping-country-option[aria-selected="true"] { background:var(--rainfall); font-weight:600; }
     .shipping-country-option[aria-selected="true"]::after { flex:0 0 auto; width:5px; height:9px; margin:0 3px 2px 0; border-right:1px solid currentColor; border-bottom:1px solid currentColor; content:""; transform:rotate(45deg); }
     @media (pointer:coarse) { .shipping-country-option { min-height:44px; padding:12px 14px !important; font-size:11px; } }
@@ -597,7 +597,7 @@
     .showcase-collage::-webkit-scrollbar { display:none; }
     .showcase-collage.is-dragging { cursor:grabbing; }
     .showcase-track { position:relative; display:flex; width:max-content; min-width:100%; align-items:center; gap:var(--gallery-gap); margin:0; padding:56px 24px; pointer-events:auto; }
-    .showcase-photo { position:relative; display:block; flex:0 0 var(--gallery-card-width); width:var(--gallery-card-width); aspect-ratio:3 / 4; box-sizing:border-box; margin:0; padding:0; overflow:hidden; border:2px solid var(--accent-tone); border-radius:0; background:var(--color-background); box-shadow:none; opacity:1; pointer-events:auto; scroll-snap-align:start; scroll-snap-stop:always; }
+    .showcase-photo { position:relative; display:block; flex:0 0 var(--gallery-card-width); width:var(--gallery-card-width); aspect-ratio:3 / 4; box-sizing:border-box; margin:0; padding:0; overflow:hidden; border:2px solid var(--sow); border-radius:0; background:var(--color-background); box-shadow:none; opacity:1; pointer-events:auto; scroll-snap-align:start; scroll-snap-stop:always; }
     .showcase-photo img { display:block; width:100%; height:100%; border:0; border-radius:0; box-shadow:none; object-fit:cover; object-position:center; pointer-events:none; transform:none; transform-origin:center; user-select:none; -webkit-user-drag:none; }
     .showcase-item-label, .showcase-note, .showcase-mobile-viewport { display:none; }
     .showcase-control { position:absolute; top:50%; z-index:40; display:grid; place-items:center; width:32px; height:32px; margin:0; padding:0; border:1px solid rgba(24,24,24,.28); border-radius:50%; background:rgba(248,244,235,.94); color:var(--espresso-brown); cursor:pointer; transform:translateY(-50%); transition:background-color 160ms ease,border-color 160ms ease; }
@@ -637,7 +637,7 @@
     .purchase-button:not(:disabled) { background:transparent; color:var(--brown); box-shadow:none; }
     .purchase-button:not(:disabled) #purchase-label, .purchase-button:not(:disabled) .purchase-price { color:inherit; }
     .purchase-button:not(:disabled):hover { background:transparent; color:var(--brown); box-shadow:none; }
-    .slot-picker:hover, .faq-button:hover { background:rgba(215,217,155,.55); }
+    .slot-picker:hover, .faq-button:hover { background:rgba(233,174,131,.55); }
     .faq-list summary:hover, .faq-list summary:hover::after { color:var(--accent); }
     .cropper-actions #saveCrop:hover, .cart-action--primary:hover { border-color:var(--espresso); background:var(--espresso); color:var(--buttercream); box-shadow:inset 0 0 0 1px var(--mustard); opacity:1; }
     .footer-contact a:hover { color:var(--light); text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:4px; opacity:1; }
@@ -765,7 +765,7 @@
     .photo-set:nth-child(-n+2) .photo-set-header { display:none; }
     .upload-grid { gap:10px; padding:0; }
     .image-slot { overflow:hidden; border:1px dashed rgba(24,24,24,.72); background:var(--upload-tile); box-shadow:none; transition:background-color 160ms ease,border-color 160ms ease; }
-    .image-slot:has(.slot-picker:hover) { border-color:var(--burgundy); background:rgba(215,217,155,.28); }
+    .image-slot:has(.slot-picker:hover) { border-color:var(--burgundy); background:rgba(233,174,131,.28); }
     .slot-picker { display:flex; flex-direction:column; gap:8px; align-items:center; justify-content:center; color:var(--upload-secondary); font-family:var(--font-body); font-size:12px; font-weight:400; letter-spacing:.015em; }
     .slot-picker-plus { color:var(--accent); font-size:28px; font-weight:400; line-height:.8; }
     .slot-picker-label { color:var(--upload-secondary); font-size:12px; line-height:1; }
@@ -839,6 +839,7 @@
     @media (min-width:1101px) { .hero-image { object-position:50% 50%; } }
     @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .header a, .add-photo-set-button, .purchase-button { transition:none; } .brand-statement-marquee { overflow-x:auto; } .brand-statement-track { animation:none; } .showcase-photo { transition:none; } #photo-preview-dialog[open] { animation:none; } }
   </style>
+  <link rel="stylesheet" href="Shared/editorial.css">
 </head>
 <body>
   <div class="announcement-bar">Perfectly sized for Instax Mini photos</div>
@@ -863,15 +864,9 @@
     <img class="floating-graphic graphic-83" src="Assets/graphics/83.png" alt="" aria-hidden="true">
     <img class="floating-graphic mobile-graphic-281" src="Assets/graphics/281.png" alt="" aria-hidden="true">
     <div class="hero-intro">
-      <h2 class="hero-intro-title hero-intro-title-desktop">many memories</h2>
-      <p class="hero-intro-copy hero-intro-copy-desktop">An 80 × 80 mm solid timber frame designed to hold the photos you actually want around you.</p>
-      <p class="hero-intro-eyebrow-mobile">one frame,</p>
-      <h2 class="hero-intro-title-mobile">many memories</h2>
-      <p class="hero-intro-copy-mobile">An 80 × 80 mm solid timber frame for your favourite pictures.</p>
-      <div class="hero-reference-text">
-        <p class="hero-reference-eyebrow">one frame,</p>
-        <h2 class="hero-reference-title">many memories</h2>
-      </div>
+      <h1 class="hero-headline"><span>one frame,</span>many memories</h1>
+      <p class="hero-support">Handcrafted interchangeable photo frames.</p>
+      <a class="hero-upload-button" href="#frame-configurator">Create your frame</a>
     </div>
   </main>
 
