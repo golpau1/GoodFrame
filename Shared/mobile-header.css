@@ -28,7 +28,7 @@
     margin: 0 !important;
     padding: 0 !important;
     overflow: hidden !important;
-    background: #513C60 !important;
+    background: #4C8676 !important;
     border: 0 !important;
     box-shadow: none !important;
   }
@@ -44,8 +44,8 @@
     margin: 0 !important;
     padding: 8px 16px !important;
     overflow: hidden !important;
-    background: #513C60 !important;
-    color: #F8F4EB !important;
+    background: #4C8676 !important;
+    color: #F3F1E0 !important;
     border: 0 !important;
     font-size: 0.875rem !important;
     font-weight: 400 !important;
@@ -71,8 +71,8 @@
     margin: 0 !important;
     padding: 0 15px !important;
     overflow: visible !important;
-    background: #181818 !important;
-    color: #F8F4EB !important;
+    background: #302828 !important;
+    color: #F3F1E0 !important;
     border: 0 !important;
     box-shadow: none !important;
   }
@@ -93,14 +93,14 @@
     height: auto !important;
     margin: 0 !important;
     padding: 0 !important;
-    color: #F8F4EB !important;
+    color: #F3F1E0 !important;
     background: transparent !important;
     font-size: 1.55rem !important;
     line-height: 1 !important;
     text-decoration: none !important;
     white-space: nowrap !important;
     transform: scaleY(0.92) !important;
-    -webkit-text-fill-color: #F8F4EB !important;
+    -webkit-text-fill-color: #F3F1E0 !important;
   }
 
   body > .secondary-header.site-navigation > .header-title.header-title--logo {
@@ -127,7 +127,7 @@
     min-height: 44px !important;
     margin: 0 !important;
     padding: 0 !important;
-    color: #F8F4EB !important;
+    color: #F3F1E0 !important;
     background: transparent !important;
     text-decoration: none !important;
     transform: none !important;
@@ -136,12 +136,12 @@
   body > .secondary-header.site-navigation > .cart-nav svg {
     width: 22px !important;
     height: 22px !important;
-    color: #F8F4EB !important;
-    stroke: #F8F4EB !important;
+    color: #F3F1E0 !important;
+    stroke: #F3F1E0 !important;
   }
 
   body > .secondary-header.site-navigation > .cart-nav .cart-count {
-    color: #F8F4EB !important;
+    color: #F3F1E0 !important;
     background: transparent !important;
     font-size: 0.9rem !important;
     line-height: 1 !important;
@@ -175,7 +175,7 @@
     height: 2px !important;
     min-height: 2px !important;
     margin: 0 !important;
-    background: #F8F4EB !important;
+    background: #F3F1E0 !important;
     border: 0 !important;
   }
 
@@ -197,8 +197,8 @@
 
   body > .mobile-nav a,
   body > .mobile-nav .mobile-nav-close {
-    color: #513C60 !important;
-    -webkit-text-fill-color: #513C60 !important;
+    color: #4C8676 !important;
+    -webkit-text-fill-color: #4C8676 !important;
   }
 }
 
@@ -235,9 +235,9 @@
     max-height: 36px !important;
     margin: 0 !important;
     padding: 0 !important;
-    background: #513C60 !important;
-    color: #F8F4EB !important;
-    -webkit-text-fill-color: #F8F4EB !important;
+    background: #4C8676 !important;
+    color: #F3F1E0 !important;
+    -webkit-text-fill-color: #F3F1E0 !important;
     font-size: 12px !important;
     font-weight: 400 !important;
     letter-spacing: 0 !important;

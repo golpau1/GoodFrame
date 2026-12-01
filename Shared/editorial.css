@@ -7,22 +7,22 @@
   font-display: swap;
 }
 :root {
-  --seedling:#F5F1E8; --sow:#191919; --foliage:#191919;
-  --pebble:#E9AE83; --rainfall:#E9AE83; --sprout:#E9AE83;
-  --mist:#D3CEC3; --upload-tile:#EBE7DD;
+  --seedling:#F3F1E0; --sow:#302828; --foliage:#302828;
+  --pebble:#4C8676; --rainfall:#4C8676; --sprout:#4C8676;
+  --mist:rgba(48,40,40,.2); --upload-tile:color-mix(in srgb, #302828 5%, #F3F1E0);
   --header-background:var(--seedling); --header-foreground:var(--sow);
   --announcement-background:var(--sow);
 }
 /* Colour application, without changing the original layout or typography. */
 .cart-count { background:var(--sow); color:var(--seedling); }
-.palette-spread { background:#EBE7DD60; }
+.palette-spread { background:var(--cream); }
 .palette-panel,.palette-panel.has-pictures { background:transparent; }
 .purchase-button:not(:disabled):hover { background:var(--action); }
 .product-option:has(input:checked) { background:var(--rainfall); }
 .add-photo-set-button { background:var(--cream); }
 .site-footer { background:var(--sow); color:var(--cream); }
 .site-footer a,.site-footer p,.site-footer .footer-meta { color:var(--cream); }
-.footer-rule { background:#f5f1e830; }
+.footer-rule { background:#F3F1E030; }
 
 /* Keep the complete hero treatment; scope its font and gutter to the hero. */
 .homepage {
@@ -31,9 +31,9 @@
   height:clamp(580px,78svh,850px); min-height:0;
   font-size:16px; line-height:1.6; letter-spacing:0;
 }
-.homepage::after { top:25%; background:linear-gradient(180deg,transparent 25%,rgba(25,25,25,.16) 60%,rgba(25,25,25,.50)); }
+.homepage::after { top:25%; background:linear-gradient(180deg,transparent 25%,rgba(48,40,40,.16) 60%,rgba(48,40,40,.50)); }
 .hero-intro { top:auto; bottom:var(--page-gutter); left:var(--page-gutter); right:var(--page-gutter); transform:none; text-align:left; display:flex; flex-direction:column; align-items:flex-start; }
-.hero-headline { text-shadow:0 1px 12px #19191955; margin:0; color:var(--cream); font-family:var(--font-hero) !important; font-size:clamp(64px,7.5vw,108px); line-height:1.02; font-style:normal; font-weight:300 !important; }
+.hero-headline { text-shadow:0 1px 12px #30282855; margin:0; color:var(--cream); font-family:var(--font-hero) !important; font-size:clamp(64px,7.5vw,108px); line-height:1.02; font-style:normal; font-weight:300 !important; }
 .hero-headline span { display:block; margin-bottom:0; font-family:var(--font-hero) !important; font-size:clamp(28px,2.5vw,36px); line-height:1.05; font-style:normal; font-synthesis:none; }
 .hero-upload-button {
   margin-top:24px; min-width:0; width:fit-content; max-width:100%;
@@ -54,12 +54,12 @@
 }
 
 /* Keep tile surfaces and plus icons; retain the original uploader geometry. */
-.image-slot { border:1px solid #D3CEC3; border-radius:5px; background:#EBE7DD; aspect-ratio:54 / 86; }
-.image-slot:has(.slot-picker:hover) { background:#e3dfd4; border-color:var(--pebble); }
+.image-slot { border:1px solid var(--mist); border-radius:5px; background:var(--upload-tile); aspect-ratio:54 / 86; }
+.image-slot:has(.slot-picker:hover) { background:color-mix(in srgb, var(--sow) 9%, var(--cream)); border-color:var(--pebble); }
 .slot-picker:hover { background:transparent; }
 .slot-picker-plus { font-size:22px; color:var(--pebble); }
 
-/* Apricot is the sole accent; action labels and outlines stay black. */
+/* Jade accents with espresso outlines and cream action labels. */
 .purchase-button,
 .purchase-button:not(:disabled),
 .purchase-button:not(:disabled):hover,
@@ -97,10 +97,10 @@ button:not(.slot-picker), .product-option, .hero-upload-button {
 .product-option:not(:has(input:checked)):hover { background:var(--upload-tile); }
 .product-option:active, .purchase-button:not(:disabled):active { transform:none; }
 .purchase-button, .purchase-button #purchase-label { text-transform:none; }
-.purchase-button:not(:disabled) { background:var(--sow); color:var(--cream); }
-.purchase-button:not(:disabled):hover { background:#333333; color:var(--cream); }
-.purchase-button:not(:disabled):active { background:var(--sow); }
-.purchase-button:disabled { background:var(--upload-tile); color:#77736C; opacity:1; border-color:#D3CEC3; }
+.purchase-button:not(:disabled) { background:var(--action); color:var(--cream); }
+.purchase-button:not(:disabled):hover { background:var(--sow); color:var(--cream); }
+.purchase-button:not(:disabled):active { background:var(--action); }
+.purchase-button:disabled { background:var(--upload-tile); color:rgba(48,40,40,.55); opacity:1; border-color:var(--mist); }
 .purchase-button:disabled #purchase-label { color:inherit; }
 .cart-country-button:focus-visible, .cart-photo-preview-button:focus-visible {
   outline:2px solid var(--sow); outline-offset:3px;
@@ -125,3 +125,10 @@ button:not(.slot-picker), .product-option, .hero-upload-button {
 }
 /* Centre the visible logo glyphs within the unchanged button box. */
 .hero-upload-button span { transform:translate(-.002em,-.124em); }
+
+/* Apply jade consistently to selected options and primary shopping actions. */
+.product-option:has(input:checked), .cart-action--primary,
+.cropper-actions #saveCrop, .slot-replace-button {
+  background:var(--action); color:var(--cream);
+}
+.add-photo-set-button { background:var(--action); color:var(--cream); }
