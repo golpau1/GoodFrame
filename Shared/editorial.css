@@ -35,9 +35,8 @@
 .hero-intro { top:auto; bottom:44px; left:var(--page-gutter); right:var(--page-gutter); transform:none; text-align:left; display:flex; flex-direction:column; align-items:flex-start; }
 .hero-headline { text-shadow:0 1px 12px #19191955; margin:0; color:var(--cream); font-family:var(--font-hero) !important; font-size:56px; line-height:1.05; font-style:normal; font-weight:300 !important; }
 .hero-headline span { display:block; margin-bottom:0; font-family:var(--font-hero) !important; font-size:28px; line-height:1.05; font-style:normal; font-synthesis:none; }
-.hero-support { max-width:38ch; margin:12px 0 0; font-size:16px; font-weight:400; line-height:1.5; color:var(--cream); }
 .hero-upload-button {
-  margin-top:16px; min-width:0; width:fit-content; max-width:100%;
+  margin-top:24px; min-width:0; width:fit-content; max-width:100%;
   height:48px; min-height:48px; padding:0 24px; border:1px solid var(--sow); border-radius:4px;
   box-shadow:none; font-size:15px; font-weight:400; letter-spacing:0; line-height:1.3; text-transform:none;
   transition:background-color 160ms ease,transform 160ms ease,box-shadow 160ms ease;
@@ -49,7 +48,6 @@
   .hero-intro { bottom:32px; }
   .hero-headline { font-size:min(42px,13.125vw); }
   .hero-headline span { font-size:22px; }
-  .hero-support { max-width:30ch; font-size:14px; }
   .hero-upload-button { height:44px; min-height:44px; }
 }
 @media (prefers-reduced-motion:reduce) {
@@ -113,3 +111,18 @@ button:not(.slot-picker), .product-option, .hero-upload-button {
   .showcase-control, .cart-close, .faq-close, .photo-preview-close,
   .checkout-result-close, .cart-photo-preview-button { min-width:44px; }
 }
+
+/* Balance this heading's glyph bearings and trailing .01em tracking.
+   Centred text applies half the indent: approximately 0.45px at 29px. */
+#product-name { text-indent:-.031em; }
+
+/* Match the existing logo face exactly, scoped to the hero action. */
+.hero-upload-button, .hero-upload-button span {
+  font-family:var(--font-logo) !important;
+  font-weight:600 !important;
+  font-synthesis:none;
+  font-kerning:normal;
+  font-feature-settings:"kern" 1;
+}
+/* Centre the visible logo glyphs within the unchanged button box. */
+.hero-upload-button span { transform:translate(-.002em,-.124em); }
