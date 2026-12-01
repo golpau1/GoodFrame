@@ -27,14 +27,14 @@
 /* Keep the complete hero treatment; scope its font and gutter to the hero. */
 .homepage {
   --font-body:"Good Frame Sans", Arial, sans-serif;
-  --page-gutter:clamp(20px,5vw,80px);
+  --page-gutter:clamp(24px,5vw,80px);
   height:clamp(580px,78svh,850px); min-height:0;
   font-size:16px; line-height:1.6; letter-spacing:0;
 }
 .homepage::after { top:25%; background:linear-gradient(180deg,transparent 25%,rgba(25,25,25,.16) 60%,rgba(25,25,25,.50)); }
-.hero-intro { top:auto; bottom:44px; left:var(--page-gutter); right:var(--page-gutter); transform:none; text-align:left; display:flex; flex-direction:column; align-items:flex-start; }
-.hero-headline { text-shadow:0 1px 12px #19191955; margin:0; color:var(--cream); font-family:var(--font-hero) !important; font-size:56px; line-height:1.05; font-style:normal; font-weight:300 !important; }
-.hero-headline span { display:block; margin-bottom:0; font-family:var(--font-hero) !important; font-size:28px; line-height:1.05; font-style:normal; font-synthesis:none; }
+.hero-intro { top:auto; bottom:var(--page-gutter); left:var(--page-gutter); right:var(--page-gutter); transform:none; text-align:left; display:flex; flex-direction:column; align-items:flex-start; }
+.hero-headline { text-shadow:0 1px 12px #19191955; margin:0; color:var(--cream); font-family:var(--font-hero) !important; font-size:clamp(64px,7.5vw,108px); line-height:1.02; font-style:normal; font-weight:300 !important; }
+.hero-headline span { display:block; margin-bottom:0; font-family:var(--font-hero) !important; font-size:clamp(28px,2.5vw,36px); line-height:1.05; font-style:normal; font-synthesis:none; }
 .hero-upload-button {
   margin-top:24px; min-width:0; width:fit-content; max-width:100%;
   height:48px; min-height:48px; padding:0 24px; border:1px solid var(--sow); border-radius:4px;
@@ -45,9 +45,8 @@
 .hero-upload-button:active { background:var(--rainfall); transform:none; box-shadow:none; }
 @media (max-width:600px) {
   .homepage { height:clamp(475.6px,67.24svh,590.4px); }
-  .hero-intro { bottom:32px; }
-  .hero-headline { font-size:min(42px,13.125vw); }
-  .hero-headline span { font-size:22px; }
+  .hero-headline { font-size:clamp(48px,15vw,72px); }
+  .hero-headline span { font-size:clamp(26px,6.5vw,30px); }
   .hero-upload-button { height:44px; min-height:44px; }
 }
 @media (prefers-reduced-motion:reduce) {
