@@ -847,6 +847,12 @@
   <link rel="stylesheet" href="Shared/editorial.css">
   <link rel="stylesheet" href="Shared/pages.css">
   <link rel="stylesheet" href="Shared/mobile-uploader.css">
+  <link rel="preload" as="image" media="(max-width:767px)" href="Assets/coffee/hero-mobile-DSCF3219-960.webp" imagesrcset="Assets/coffee/hero-mobile-DSCF3219-480.webp 480w, Assets/coffee/hero-mobile-DSCF3219-960.webp 960w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" media="(min-width:768px)" href="Assets/coffee/hero-desktop-open-frame-1920.webp" imagesrcset="Assets/coffee/hero-desktop-open-frame-1024.webp 1024w, Assets/coffee/hero-desktop-open-frame-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" href="Assets/coffee/gallery-frame-colourful-books.webp" imagesrcset="Assets/coffee/gallery-frame-colourful-books-480.webp 480w, Assets/coffee/gallery-frame-colourful-books.webp 1080w" imagesizes="100vw">
+  <link rel="preload" as="image" href="Assets/coffee/gallery-new-01-couple-frame-worktable.webp" imagesrcset="Assets/coffee/gallery-new-01-couple-frame-worktable-480.webp 480w, Assets/coffee/gallery-new-01-couple-frame-worktable.webp 1080w" imagesizes="100vw">
+  <link rel="stylesheet" href="Shared/hero-slideshow.css">
+  <script src="Shared/hero-slideshow.js" defer></script>
   <script src="Shared/pages.js" defer></script>
 </head>
 <body>
@@ -862,12 +868,20 @@
     </a>
   </header>
   <main class="homepage" id="home" tabindex="-1">
-    <picture>
+    <div class="hero-slideshow" aria-hidden="true">
+    <picture class="hero-slide is-active">
       <source media="(max-width: 767px)" srcset="Assets/coffee/hero-mobile-DSCF3219-480.webp 480w, Assets/coffee/hero-mobile-DSCF3219-960.webp 960w" sizes="100vw" type="image/webp" width="960" height="1280">
       <source media="(min-width: 1101px)" srcset="Assets/coffee/hero-desktop-open-frame-1024.webp 1024w, Assets/coffee/hero-desktop-open-frame-1920.webp 1920w" sizes="100vw" type="image/webp" width="1920" height="1280">
       <source media="(min-width: 768px)" srcset="Assets/coffee/hero-desktop-open-frame-1024.webp 1024w, Assets/coffee/hero-desktop-open-frame-1920.webp 1920w" sizes="100vw" type="image/webp" width="1920" height="1280">
       <img class="hero-image" src="Assets/coffee/hero-desktop-open-frame-1024.webp" srcset="Assets/coffee/hero-desktop-open-frame-1024.webp 1024w, Assets/coffee/hero-desktop-open-frame-1920.webp 1920w" sizes="100vw" width="1920" height="1280" alt="Open timber photo frame with printed memories on colourful patterned fabric" fetchpriority="high">
     </picture>
+      <picture class="hero-slide hero-slide--books">
+        <img class="hero-image" src="Assets/coffee/gallery-frame-colourful-books.webp" srcset="Assets/coffee/gallery-frame-colourful-books-480.webp 480w, Assets/coffee/gallery-frame-colourful-books.webp 1080w" sizes="100vw" width="1080" height="1440" alt="Good Frame displayed in front of colourful books" loading="eager" decoding="async">
+      </picture>
+      <picture class="hero-slide hero-slide--worktable">
+        <img class="hero-image" src="Assets/coffee/gallery-new-01-couple-frame-worktable.webp" srcset="Assets/coffee/gallery-new-01-couple-frame-worktable-480.webp 480w, Assets/coffee/gallery-new-01-couple-frame-worktable.webp 1080w" sizes="100vw" width="1080" height="1512" alt="Good Frame on a workshop cutting mat" loading="eager" decoding="async">
+      </picture>
+    </div>
     <img class="floating-graphic graphic-71" src="Assets/graphics/71.png" alt="" aria-hidden="true">
     <img class="floating-graphic graphic-83" src="Assets/graphics/83.png" alt="" aria-hidden="true">
     <img class="floating-graphic mobile-graphic-281" src="Assets/graphics/281.png" alt="" aria-hidden="true">

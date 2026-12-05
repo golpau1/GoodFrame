@@ -19,3 +19,17 @@
   #create-page .slot-picker-plus { font-size:30px; }
   #create-page .purchase-row { padding:8px 0 0; gap:8px; }
 }
+
+@media (max-width:600px) {
+  #create-page .slot-upload-status.is-complete { display:none; }
+  #create-page .slot-replace-button {
+    inset:auto 6px 6px auto;
+    width:auto; min-height:26px; padding:5px 8px;
+    border:1px solid var(--sow); border-radius:3px;
+    background:var(--cream); color:var(--sow);
+    font-size:10px; line-height:1.2; opacity:1;
+  }
+  #create-page .slot-replace-button:hover { background:var(--sow); color:var(--cream); }
+  #create-page .slot-replace-button:focus-visible { outline-offset:2px; }
+  #create-page .slot-upload-status:not(.is-complete) { bottom:38px; }
+}

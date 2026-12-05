@@ -1,0 +1,17 @@
+.hero-slideshow { position:absolute; inset:0; z-index:1; isolation:isolate; }
+.hero-slide {
+  position:absolute; inset:0; display:block; opacity:0; z-index:0;
+  transition:opacity 800ms ease-in-out;
+}
+.hero-slide.is-active { opacity:1; z-index:2; }
+/* Keep the outgoing photograph opaque underneath the incoming one throughout the fade. */
+.hero-slide.is-leaving { opacity:1; z-index:1; }
+html[data-page="home"] .hero-slide--books .hero-image { object-position:50% 52%; }
+html[data-page="home"] .hero-slide--worktable .hero-image { object-position:58% 48%; }
+@media (max-width:767px) {
+  html[data-page="home"] .hero-slide--books .hero-image { object-position:58% 50%; }
+  html[data-page="home"] .hero-slide--worktable .hero-image { object-position:80% 50%; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero-slide { transition:none; }
+}
