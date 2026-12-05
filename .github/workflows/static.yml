@@ -37,6 +37,7 @@ jobs:
         run: |
           mkdir -p .pages-site
           rsync -a --exclude '.git' --exclude '.pages-site' ./ .pages-site/
+          cp --remove-destination 'index.html' '.pages-site/create/index.html'
           cp 'Checkout/success.html' '.pages-site/order-confirmation.html'
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

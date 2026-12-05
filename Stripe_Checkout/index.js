@@ -86,7 +86,7 @@ app.use((req, res, next) => {
     next()
 })
 
-app.get(['/', '/index.html', '/home'], (req, res) => {
+app.get(['/', '/index.html', '/home', '/create', '/create/'], (req, res) => {
     res.sendFile(homepagePath)
 })
 

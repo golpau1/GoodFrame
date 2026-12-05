@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <base href="/">
+  <script>
+    document.documentElement.dataset.page = /^\/create(?:\/|$)/.test(location.pathname) ? "create" : "home";
+  </script>
   <!-- Preserve the production Good Frame analytics property. -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W0QXKZ2E0E"></script>
   <script>
@@ -841,6 +845,8 @@
     @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .header a, .add-photo-set-button, .purchase-button { transition:none; } .brand-statement-marquee { overflow-x:auto; } .brand-statement-track { animation:none; } .showcase-photo { transition:none; } #photo-preview-dialog[open] { animation:none; } }
   </style>
   <link rel="stylesheet" href="Shared/editorial.css">
+  <link rel="stylesheet" href="Shared/pages.css">
+  <script src="Shared/pages.js" defer></script>
 </head>
 <body>
   <div class="announcement-bar">Perfectly sized for Instax Mini photos</div>
@@ -848,13 +854,13 @@
     <nav class="header-left-nav" aria-label="Primary navigation">
       <a class="header-faq-link" href="#faq-dialog" aria-label="Open FAQ" aria-haspopup="dialog">FAQ</a>
     </nav>
-    <a class="header-brand" href="/" aria-label="Good Frame home">Good Frame</a>
+    <a class="header-brand" href="/" data-page-link aria-label="Good Frame home">Good Frame</a>
     <a href="/cart" id="cart-link" aria-label="Open cart, 0 items" aria-haspopup="dialog">
       <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
       <span class="cart-count" aria-hidden="true">0</span>
     </a>
   </header>
-  <main class="homepage" id="home">
+  <main class="homepage" id="home" tabindex="-1">
     <picture>
       <source media="(max-width: 767px)" srcset="Assets/coffee/hero-mobile-DSCF3219-480.webp 480w, Assets/coffee/hero-mobile-DSCF3219-960.webp 960w" sizes="100vw" type="image/webp" width="960" height="1280">
       <source media="(min-width: 1101px)" srcset="Assets/coffee/hero-desktop-open-frame-1024.webp 1024w, Assets/coffee/hero-desktop-open-frame-1920.webp 1920w" sizes="100vw" type="image/webp" width="1920" height="1280">
@@ -865,10 +871,13 @@
     <img class="floating-graphic graphic-83" src="Assets/graphics/83.png" alt="" aria-hidden="true">
     <img class="floating-graphic mobile-graphic-281" src="Assets/graphics/281.png" alt="" aria-hidden="true">
     <div class="hero-intro">
-      <h1 class="hero-headline"><span>one frame,</span>endless memories</h1>
+      <h1 class="hero-headline">one frame, many memories</h1>
+      <a class="hero-upload-button" href="/create" data-page-link><span>Upload photos</span></a>
     </div>
   </main>
 
+  <main id="create-page" tabindex="-1" aria-label="Personalise your frame">
+  <a class="back-home" href="/" data-page-link>← Back to home</a>
   <section class="palette-spread" id="frame-configurator" aria-label="Frame configurator">
     <div class="palette-panel">
       <div class="configurator" id="configurator" data-variant-ready="false" aria-hidden="false">
@@ -922,6 +931,8 @@
     </div>
   </section>
 
+  </main>
+
   <div id="cropperOverlay" role="dialog" aria-modal="true" aria-label="Adjust image crop" aria-hidden="true">
     <section id="cropperDialog">
       <p class="cropper-error" id="cropper-error" role="alert" hidden></p>
@@ -933,7 +944,7 @@
   <footer class="site-footer" aria-label="Good Frame footer">
     <div class="footer-grid">
       <div class="footer-brand-block">
-        <a class="footer-brand" href="/" aria-label="Good Frame home">Good Frame</a>
+        <a class="footer-brand" href="/" data-page-link aria-label="Good Frame home">Good Frame</a>
         <p class="footer-tagline">TINY FRAMES, BIG MEMORIES</p>
       </div>
       <div class="footer-connect">

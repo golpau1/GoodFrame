@@ -1,0 +1,73 @@
+/* Route visibility is applied before paint; the shared cart and uploader stay intact. */
+html[data-page="home"] #create-page,
+html[data-page="home"] .site-footer,
+html[data-page="home"] .announcement-bar,
+html[data-page="create"] .homepage { display:none; }
+
+html[data-page="home"] .header {
+  --header-foreground:#fff;
+  --header-background:transparent;
+  position:absolute;
+  inset:0 0 auto;
+  grid-template-columns:minmax(0,1fr) auto auto;
+  column-gap:clamp(16px,3vw,36px);
+  height:auto;
+  min-height:80px;
+  padding: max(20px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) 20px max(24px,env(safe-area-inset-left));
+  background:transparent;
+  border:0;
+  color:#fff;
+}
+html[data-page="home"] .header-brand { grid-column:1; grid-row:1; justify-self:start; }
+html[data-page="home"] .header-left-nav { grid-column:2; grid-row:1; }
+html[data-page="home"] #cart-link { grid-column:3; grid-row:1; }
+html[data-page="home"] .header a { min-height:44px; display:inline-flex; align-items:center; }
+html[data-page="home"] .cart-count { background:#fff; color:var(--sow); top:4px; }
+html[data-page="home"] .header a:focus-visible { outline:2px solid #fff; outline-offset:5px; }
+html[data-page="home"] .homepage {
+  height:100vh;
+  height:100dvh;
+  min-height:320px;
+  margin:0;
+  padding:0;
+}
+html[data-page="home"] .hero-image { inset:0; width:100%; height:100%; object-fit:cover; }
+html[data-page="home"] .homepage::after {
+  inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.27),rgba(0,0,0,.22) 50%,rgba(0,0,0,.16));
+}
+html[data-page="home"] .floating-graphic { display:none; }
+html[data-page="home"] .hero-intro {
+  inset:50% 24px auto;
+  width:auto;
+  margin:0;
+  transform:translateY(-50%);
+  align-items:center;
+  text-align:center;
+  color:#fff;
+}
+html[data-page="home"] .hero-headline {
+  max-width:100%;
+  color:#fff;
+  font-size:clamp(44px,6.7vw,104px);
+  line-height:1.05;
+  text-wrap:balance;
+}
+html[data-page="home"] .hero-upload-button {
+  margin-top:28px;
+  min-width:180px;
+  min-height:48px;
+  padding:0 28px;
+  border:1px solid #fff;
+  border-radius:0;
+  background:transparent;
+  color:#fff;
+}
+html[data-page="home"] .hero-upload-button:hover { background:#fff; color:var(--sow); }
+html[data-page="home"] .hero-upload-button:focus-visible { outline-color:#fff; }
+.back-home { display:inline-flex; align-items:center; min-height:44px; margin:12px var(--page-gutter,24px) 0; }
+@media (max-width:600px) {
+  html[data-page="home"] .header { column-gap:16px; padding-right:20px; padding-left:20px; }
+  html[data-page="home"] .header-brand { font-size:30px; }
+  html[data-page="home"] .hero-headline { max-width:500px; font-size:clamp(44px,10vw,60px); }
+}
