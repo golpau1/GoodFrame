@@ -1,0 +1,21 @@
+.uploader-support-mobile { display:none; }
+
+/* Match the storefront's existing mobile breakpoint; tablet and desktop stay intact. */
+@media (max-width:600px) {
+  #create-page .back-home { display:none; }
+  #create-page .palette-spread { border-top:0; }
+  #create-page .palette-panel { padding:16px var(--page-gutter) 20px; }
+  #create-page .product-selector { margin-bottom:14px; }
+  #create-page .uploader-support { margin:5px auto 12px; }
+  #create-page .uploader-support-desktop { display:none; }
+  #create-page .uploader-support-mobile { display:inline; }
+  #create-page .upload-section { padding:0 0 8px; }
+  /* Keep progress available to assistive technology without the horizontal rule. */
+  #create-page .uploader-progress-track {
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0;
+  }
+  #create-page .photo-sets { grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+  #create-page .slot-picker-plus { font-size:30px; }
+  #create-page .purchase-row { padding:8px 0 0; gap:8px; }
+}
